@@ -17,7 +17,7 @@
 #
 # The annotation that would silence the rule cannot go here: a trailing comment
 # on a FROM line is parsed as extra arguments and fails the build.
-FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine@sha256:0a5f7fe796599ff487605987432e7619ae45beeb2fba4c2ce0b907879932aebf AS builder
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS builder
 
 # Provided automatically by buildx.
 ARG TARGETARCH
